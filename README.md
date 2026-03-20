@@ -1,2 +1,3 @@
-# modern-survey-tool-rgx1
-Automated issue comment bot repository
+# Modern Survey Tool Rgx1
+
+Automated issue comment bot repository.
